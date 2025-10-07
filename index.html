@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Noir & Blanc</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark">
+    <header>
+        <nav>
+            <div class="nav-center">
+                <a href="#home">Accueil</a>
+                <a href="#cv">CV</a>
+                <a href="#skills">Compétences</a>
+                <a href="#projects">Projets</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="nav-right">
+                <button id="settings-toggle" class="settings-btn">Paramètres</button>
+            </div>
+        </nav>
+    </header>
+
+    <div id="settings-modal" class="settings-modal">
+        <div class="settings-content">
+            <h3>Paramètres</h3>
+            <div class="setting-row">
+                <span>Thème :</span>
+                <label class="switch">
+                    <input type="checkbox" id="theme-switch">
+                    <span class="slider"></span>
+                    <span class="switch-label">O</span>
+                    <span class="switch-label">I</span>
+                </label>
+            </div>
+            <div class="setting-row">
+                <span>Volume :</span>
+                <div class="volume-slider">
+                    <input type="range" id="volume-range" min="0" max="100" value="50">
+                    <span id="volume-value" class="volume-value">50</span>
+                </div>
+            </div>
+            <button id="close-settings" class="close-btn">Fermer</button>
+        </div>
+    </div>
+
+    <main>
+        <!-- Section Portfolio au centre -->
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <h1>Portfolio</h1>
+                <div class="intro-anim">
+                    <span>Créatif</span>
+                    <span>Curieux</span>
+                    <span>Passionné</span>
+                    <span>Innovant</span>
+                </div>
+                <p>
+                    Bienvenue sur mon site personnel.<br>
+                    Découvre mon parcours, mes compétences, mon CV et mes projets.<br>
+                    Un design moderne, alterné et interactif.
+                </p>
+            </div>
+        </section>
+
+        <!-- Section CV à gauche, image encadrée à droite -->
+        <section id="cv" class="alt-section left">
+            <div class="alt-content">
+                <div class="alt-text">
+                    <h2>CV</h2>
+                    <p>
+                        <strong>Nom :</strong> Lazer<br>
+                        <strong>Formation :</strong> Étudiant en informatique, passionné par le développement web et la création visuelle.<br>
+                        <strong>Expérience :</strong>
+                    </p>
+                    <ul>
+                        <li>Développeur Front-End (HTML, CSS, JavaScript)</li>
+                        <li>Création de sites web responsives</li>
+                        <li>Projets personnels et scolaires</li>
+                        <li>Participation à des hackathons et concours de programmation</li>
+                        <li>Travail en équipe sur des projets open-source</li>
+                    </ul>
+                    <blockquote>
+                        "Toujours prêt à apprendre et à relever de nouveaux défis !"
+                    </blockquote>
+                    <a href="CV_mattéo.pdf" download class="cv-download-btn">Télécharger le CV PDF</a>
+                </div>
+                <div class="alt-image image-frame">
+                    <!-- Remplace par ton image -->
+                    <img src="cv-matteo.jpg" alt="CV Mattéo" class="cv-image" id="cv-preview">
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Compétences à droite, image encadrée à gauche -->
+        <section id="skills" class="alt-section right">
+            <div class="alt-content">
+                <div class="alt-image image-frame">
+                    <!-- Espace pour une image ou illustration -->
+                    <div class="img-placeholder">Image Compétences</div>
+                </div>
+                <div class="alt-text">
+                    <h2>Compétences</h2>
+                    <div class="skills">
+                        <div class="skill" data-lang="HTML5">HTML5</div>
+                        <div class="skill" data-lang="CSS3">CSS3</div>
+                        <div class="skill" data-lang="JavaScript">JavaScript</div>
+                        <div class="skill" data-lang="Java">Java</div>
+                        <div class="skill" data-lang="Python">Python</div>
+                        <div class="skill" data-lang="Photoshop">Photoshop</div>
+                        <div class="skill" data-lang="Gestion de projet">Gestion de projet</div>
+                        <div class="skill" data-lang="Communication">Communication</div>
+                    </div>
+                    <p>
+                        Clique sur un langage pour en savoir plus et voir une animation !
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Projets à gauche, image encadrée à droite -->
+        <section id="projects" class="alt-section left">
+            <div class="alt-content">
+                <div class="alt-text">
+                    <h2>Projets</h2>
+                    <ul>
+                        <li>Site web portfolio interactif</li>
+                        <li>Application de gestion de tâches</li>
+                        <li>Jeu vidéo en Java</li>
+                        <li>Automatisation e-commerce en Python</li>
+                    </ul>
+                    <p>
+                        Découvre mes réalisations et prototypes !
+                    </p>
+                </div>
+                <div class="alt-image image-frame">
+                    <!-- Espace pour une image ou illustration -->
+                    <div class="img-placeholder">Image Projet</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Contact à droite, image encadrée à gauche -->
+        <section id="contact" class="alt-section right">
+            <div class="alt-content">
+                <div class="alt-image image-frame">
+                    <!-- Espace pour une image ou illustration -->
+                    <div class="img-placeholder">Image Contact</div>
+                </div>
+                <div class="alt-text">
+                    <h2>Contact</h2>
+                    <p>
+                        Tu veux me contacter ? Remplis le formulaire ci-dessous ou envoie-moi un mail à <strong>lazer@email.com</strong>.
+                    </p>
+                    <form action="#">
+                        <input type="text" placeholder="Ton nom" required>
+                        <input type="email" placeholder="Ton email" required>
+                        <textarea placeholder="Ton message" required></textarea>
+                        <button type="submit">Envoyer</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        &copy; 2025 Lazer - Portfolio Noir & Blanc
+    </footer>
+    <div id="cv-modal" class="cv-modal">
+        <div class="cv-modal-content">
+            <img src="cv-matteo.jpg" alt="CV Mattéo grand" class="cv-image-large">
+            <button id="close-cv-modal" class="close-btn">Fermer</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
